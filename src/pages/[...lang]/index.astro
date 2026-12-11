@@ -34,14 +34,12 @@ const S = {
       <div>
         <h1>{T.tagline}</h1>
         <p class="lead">{S.lead}</p>
-        <a class="btn primary" href="#log">{S.open}</a>
-        <a class="btn" href={lurl(lang, '/about/')}>{S.about}</a>
       </div>
     </section>
 
     <section class="section" id="log">
-      <div class="paper notebook">
-        <div class="heading">{S.logbook}</div>
+      <div>
+        <h2 class="list-heading">{S.logbook}</h2>
         {
           posts.length ? (
             posts.map((p) => <PostCard post={p} lang={lang} />)

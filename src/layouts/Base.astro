@@ -58,7 +58,7 @@ const is = (p: string) => (p === '/' ? neutral === '/' : neutral.startsWith(p));
     <meta property="og:image:alt" content={fullTitle} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={ogUrl} />
-    <meta name="theme-color" content="#261509" />
+    <meta name="theme-color" content="#ffffff" />
 
   </head>
   <body>
@@ -76,7 +76,7 @@ const is = (p: string) => (p === '/' ? neutral === '/' : neutral.startsWith(p));
             </g>
             <circle cx="12" cy="11" r="1.7" fill="var(--accent)" />
           </svg>
-          Sky <span class="hand">Workbench</span>
+          Sky Workbench
         </a>
         <nav class="nav" aria-label="Main">
           <a href={lurl(lang, '/')} aria-current={is('/') || is('/posts') ? 'page' : undefined}>{T.navLog}</a>
@@ -93,7 +93,7 @@ const is = (p: string) => (p === '/' ? neutral === '/' : neutral.startsWith(p));
 
     <footer class="site-footer">
       <div class="wrap">
-        <span>© {new Date().getFullYear()} {SITE.name} · <span class="hand">{T.clearSkies}</span></span>
+        <span>© {new Date().getFullYear()} Nikolaos Karampitsos</span>
         <span>
           <a href={lurl(lang, '/about/')}>{T.navAbout}</a>{' · '}
           <a href={lurl(lang, '/tags/')}>{T.tags}</a>{' · '}

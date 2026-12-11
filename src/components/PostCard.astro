@@ -18,5 +18,5 @@ const T = t(lang);
     <div class="when"><time datetime={date.toISOString()}>{formatDate(date, lang)}</time> · {readingMinutes(post)} {T.minRead}</div>
     <p>{description}</p>
   </div>
-  {cover && <Image class="thumb" src={cover} alt={coverAlt} width={300} height={200} loading="lazy" />}
+  {cover && <Image class="thumb" src={cover} alt={coverAlt} width={640} height={427} loading="lazy" />}
 </a>
